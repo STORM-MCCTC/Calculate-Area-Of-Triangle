@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculateArea_Triangle_CSharp", "CalculateArea_Triangle_CSharp.csproj", "{53493748-EE97-4BD9-8726-CEF2143E1660}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53493748-EE97-4BD9-8726-CEF2143E1660}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53493748-EE97-4BD9-8726-CEF2143E1660}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53493748-EE97-4BD9-8726-CEF2143E1660}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53493748-EE97-4BD9-8726-CEF2143E1660}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEE76FBF-05E5-4518-9EB9-2D104F081B89}
+	EndGlobalSection
+EndGlobal
